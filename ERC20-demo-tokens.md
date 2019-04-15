@@ -22,7 +22,7 @@ For all smart contract interactions do:
 ## Zeenus
 
 - Symbol: ZEENUS
-- Name: Zeenus
+- Name: Zeenus 💪
 - Contract: [0x1f9061B953bBa0E36BF50F21876132DcF276fC6e](https://rinkeby.etherscan.io/address/0x1f9061B953bBa0E36BF50F21876132DcF276fC6e)
 - Faucet: Call `drip` of [the token contract](https://rinkeby.etherscan.io/address/0x1f9061B953bBa0E36BF50F21876132DcF276fC6e#writeContract)
 - Information: https://ethereum.stackexchange.com/a/68072
