@@ -1,8 +1,13 @@
 The following ERC20 tokens are used in the wallet for demonstration purposes.
 
 For all smart contract interactions do:
-1. Use the same mnemonic in wallet-demo and Metamask
-2. Use Etherscan together with Metamask to interact with the smart contract
+1. Use a spare browser with Metamask installed that does not hold real coins (e.g. Brave, Firefox Developer Edition)
+2. Use the same 12 words mnemonic in wallet-demo and Metamask
+3. Go to a smart contract address page in Etherscan (e.g. `https://rinkeby.etherscan.io/address/0x0c8184c21a51cdb7df9e5dc415a6a54b3a39c991`)
+4. Click the "Write Contract" tab
+5. Click "Connect with Metamask"<br>![](https://i.ibb.co/zHySqtL/connect-metamask.png)
+6. When Etherscan shows a green dot, you are ready to call smart contract methods by clicking the "Write" button below the method name.<br>![](https://i.ibb.co/27gryPv/contract-call.png)
+
 
 ## Avocado
 
